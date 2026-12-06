@@ -1,0 +1,27 @@
+{
+  "locations": [
+    {
+      "name": "Chicago",
+      "lat": 41.8781,
+      "lon": -87.6298,
+      "timezone": "America/Chicago"
+    },
+    {
+      "name": "Los Angeles",
+      "lat": 34.0522,
+      "lon": -118.2437,
+      "timezone": "America/Los_Angeles"
+    }
+  ],
+  "timezone": "America/Chicago",
+  "units": "imperial",
+  "update_hour": 2,
+  "autostart": false,
+  "deep_sleep": false,
+  "awake_minutes": 10,
+  "retry_minutes": 15,
+  "accent_red": true,
+  "rain_border": true,
+  "rain_threshold": 50,
+  "forecast_days": 16
+}
